@@ -1,0 +1,15 @@
+langgraph
+langchain
+langchain-openai
+langchain-community
+pydantic
+python-dotenv
+fastapi
+uvicorn
+httpx
+langchain-groq
+langchain-google-genai
+pinecone-client
+langchain-pinecone
+langfuse
+tenacity

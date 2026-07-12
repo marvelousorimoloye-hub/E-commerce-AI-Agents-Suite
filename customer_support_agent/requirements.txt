@@ -1,0 +1,10 @@
+langgraph
+langchain
+langchain-core
+langchain-groq
+langchain-google-genai
+fastapi
+uvicorn[standard]
+python-dotenv
+pydantic
+httpx

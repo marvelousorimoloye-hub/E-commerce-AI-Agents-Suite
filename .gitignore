@@ -1,0 +1,59 @@
+# ==================== Environment / secrets ====================
+.env
+.env.*
+!.env.example
+
+# ==================== Python ====================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv/
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+n8n-langgraph-agent-env/
+# ==================== Databases / LangGraph checkpoints ====================
+*.db
+*.sqlite
+*.sqlite3
+
+# ==================== Generated run artifacts (not source) ====================
+# smart-inventory-agent writes these at runtime - regenerated on each run,
+# shouldn't be committed
+forecasts/
+approvals/
+pos/
+
+# ==================== Logs ====================
+*.log
+
+# ==================== IDE / editor / OS ====================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ==================== Jupyter (if any exploratory notebooks get added) ====================
+.ipynb_checkpoints/
+
+# ==================== n8n local execution data (if exported alongside workflow JSON) ====================
+.n8n/
+*.json
+!n8n/*.json
+
+
+# ==================== Node (in case any custom n8n nodes/scripts get added later) ====================
+node_modules/
+npm-debug.log*
+
+# ==================== Streamlit ====================
+.streamlit/secrets.toml

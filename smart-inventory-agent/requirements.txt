@@ -1,0 +1,9 @@
+pandas
+numpy
+prophet
+langgraph
+langchain
+langchain-groq
+langchain-google-genai
+langfuse
+python-dotenv
