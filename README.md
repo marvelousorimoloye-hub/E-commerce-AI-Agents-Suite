@@ -87,4 +87,4 @@ General shape, for all three:
 
 ## Status
 
-This is a portfolio/demo project, not a production deployment. Several integrations are intentionally mocked (Shopify, Klaviyo, supplier APIs, review platforms) and some numbers (product pricing, discount logic) use placeholder values flagged clearly in code. See `PROJECT_OVERVIEW.md` → **Limitations** for the honest list.
+This is a portfolio project, not a production deployment. Several integrations are intentionally mocked (Shopify, Klaviyo, supplier APIs, review platforms) and some numbers (product pricing, discount logic) use placeholder values flagged clearly in code. See `PROJECT_OVERVIEW.md` → **Limitations** for the honest list.
